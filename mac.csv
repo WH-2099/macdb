@@ -14114,6 +14114,7 @@ MA-L,08181A,zte corporation,"12/F ZTE Plaza,Keji Road South,Hi-Tech Industrial P
 MA-L,08184C,"A. S. Thomas, Inc.",355 Providence Hwy Westwood MA US 02090 
 MA-L,0819A6,"HUAWEI TECHNOLOGIES CO.,LTD","D1-4,Huawei Industrial Base,Bantian,Longgang ShenZhen GuangDong CN 518129 "
 MA-L,081A1E,"Shenzhen iComm Semiconductor CO.,LTD","Room204,scientific research building,Tsinghua Hi-Tech Park,No.13 Langshan Road,Nanshan District Shenzhen Guangdong CN 518067 "
+MA-L,081AD7,"Sichuan Heentai Semiconductor Co.,Ltd.","Empeter Intelligent Manufacturing Industrial Park, Chuanshan District, Suining City, Sichuan Province,China Suning Sichuan CN 629000 "
 MA-L,081AFD,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,081C6E,Xiaomi Communications Co Ltd,"#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road Beijing Haidian District CN 100085 "
 MA-L,081DC4,Thermo Fisher Scientific Messtechnik GmbH,Frauenauracher Strasse 96 Erlangen  DE 91056 
@@ -18439,6 +18440,7 @@ MA-L,281F81,SOXAI Inc.,"1102, Chuo Dai-6 Kannai Building 1-2-1 Furocho, Naka-ku 
 MA-L,28221E,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
 MA-L,282246,"Beijing Sinoix Communication Co., LTD",Gehua Tower Room 603  Beijing CN 100000 
 MA-L,282373,Digita,Jämsänkatu 2 Helsinki Uusimaa FI 00520 
+MA-L,2823E2,"Feitian Technologies Co., Ltd","Floor 17, Tower B, Huizhi Mansion, No.9 Xueqing Rd, Haidian District Beijing  CN 100085 "
 MA-L,2823F5,"China Mobile (Hangzhou) Information Technology Co., Ltd.","No. 1600 Yuhangtang Road, Wuchang Street, Yuhang District Hangzhou Zhejiang CN 310000 "
 MA-L,2824C9,Amazon Technologies Inc.,P.O Box 8102  Reno NV US 89507 
 MA-L,2824FF,WNC Corporation,"No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308 "
@@ -22157,6 +22159,7 @@ MA-L,40BD9E,"Physio-Control, Inc",11811 Willows Rd NE Redmond WA US 98052
 MA-L,40BEEE,"Shenzhen Yunding Information Technology Co.,Ltd","32G, Tower E, CR Land Building, Tong Gu Road 5#, Nanshan District,,Guangdong,CN  Shenzhen Guangdong CN 518000 "
 MA-L,40BF17,Digistar Telecom. SA,"Av. Theodomiro Porto da Fonseca, 3101 Sao Leopoldo RS BR 9302080 "
 MA-L,40C02F,Actiontec Electronics Inc.,"2445 Augustine Dr #501 Santa Clara  CA US 95054 "
+MA-L,40C03A,TP-Link Systems Inc.,10 Mauchly  Irvine CA US 92618 
 MA-L,40C0EE,365mesh Pty Ltd,502/32 Delhi Road North Ryde NSW AU 2113 
 MA-L,40C1F6,"Shenzhen Jingxun Technology Co., Ltd.","3/F, A5 Building, Zhiyuan Community, No. 1001, Xueyuan Road, Nanshan District Shenzhen  CN 518071 "
 MA-L,40C245,"Shenzhen Hexicom Technology Co., Ltd.","1510 West Building,Nanshan Software Park, Nanshan Dist. Shenzhen Guangdong CN 518053 "
@@ -22530,6 +22533,15 @@ MA-L,4471B3,Logitech Far East,"#2 Creation Rd. 4, Hsinchu  TW 300 "
 MA-L,4472AC,AltoBeam Inc.,"B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 "
 MA-L,4473D6,Logitech,7700 Gateway Blvd Newark CA US 94560 
 MA-L,44746C,Sony Corporation,1-7-1 Konan Minato-ku Tokyo  JP 108-0075 
+MA-L,44754C,IEEE Registration Authority,445 Hoes Lane Piscataway NJ US 08554 
+MA-M,44754C0,"Guangzhou Felicity Solar Technology Co., Ltd","(Airport Baiyun)No.2, 4, 6, 8, 10, and 12 Donghua Huaye Road, Renhe Town, Baiyun District, Guangzhou, Guangdong, P. R. China guangzhou guangdong CN 510000 "
+MA-M,44754C5,Nuance Hearing Ltd.,"Raoul Wallenberg 24, Building A1, Floor 3 Tel Aviv  IL 6971920 "
+MA-M,44754C6,"Brown Bear Technologies, LLC.","N14W24200 Tower Pl #205 Waukesha WI US 53188 "
+MA-M,44754C8,"Shenzhen RimeLynx Technology Co., Ltd.","Room 805-C51, Qianhai Xiangbin Building, No. 18 Free Trade West Street, Nanshan Subdistrict, Qianhai Shenzhen-Hong Kong Cooperation Zone Shenzhen Guangdong CN 518054 "
+MA-M,44754CA,SMOAD Networks Private Limited,"8th Floor, Gee Gee Emerald Tower Sterling Rd, Seetha Nagar, Nungambakkam Chennai Tamil Nadu IN 600034 "
+MA-M,44754CB,"BAIRY KOREA Co.,Ltd.","#601-603, 130 Digital-ro, Geumcheon-gu  Seoul  Seoul KR 08589 "
+MA-M,44754CC,Witine Limited,"Council Offices, London Road Saffron Walden  GB CB11 4ER "
+MA-M,44754CD,"Nanjing Jingyi Power New Energy Co.,Ltd","Industrial Concentration Zone，Dongping Town ,Lishui District,Nanjing City Lishui  CN 211212 "
 MA-L,447609,"New H3C Technologies Co., Ltd","466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 "
 MA-L,447654,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
 MA-L,4476E7,TECNO MOBILE LIMITED,"ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG Hong Kong Hong Kong HK 999077 "
@@ -22999,6 +23011,7 @@ MA-M,485E0ED,"Huaqin Technology Co.,Ltd",Pudong New Area Shanghai  CN 201203
 MA-M,485E0EE,ELOOM SYSTEM,"87-26, Seokjeong-ro 301beon-gil Michuhol-gu Incheon KR 22117 "
 MA-L,485F08,"TP-LINK TECHNOLOGIES CO.,LTD.","2-7th floors of South Building and 3-11th floors of North Building, No. 396, Jucai Road, Changhe Street, Binjiang District Hangzhou City Zhejiang Province, CN 310000 "
 MA-L,485F2D,Amazon Technologies Inc.,P.O Box 8102  Reno NV US 89507 
+MA-L,485F85,Juniper Networks,1133 Innovation Way Sunnyvale CA US 94089 
 MA-L,485F99,Cloud Network Technology (Samoa) Limited,"Building D21,No.1, East Zone 1st Road,Xiyong Town,Shapingba District Chongqing Chongqing CN 401332 "
 MA-L,485FDF,zte corporation,"12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 "
 MA-L,48605F,LG Electronics (Mobile Communications),"60-39, Gasan-dong, Geumcheon-gu Seoul  KR 153-801 "
@@ -23323,6 +23336,7 @@ MA-L,48F8E1,Nokia,600 March Road Kanata Ontario CA K2K 2E6
 MA-L,48F8FF,"CHENGDU KT ELECTRONIC HI-TECH CO.,LTD","No.9, 3rd Wuke Road, Wuhou District Chengdu Sichuan Province CN 610045 "
 MA-L,48F925,Maestronic,"#205-3689 1st Avenue East Vancouver  CA 88BC V5M 1C2 "
 MA-L,48F97C,"Fiberhome Telecommunication Technologies Co.,LTD",No.5 DongXin Road Wuhan Hubei CN 430074 
+MA-L,48FAE8,"Honor Device Co., Ltd.","Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 "
 MA-L,48FC07,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,48FC7C,"Shenzhen Huidu Technology Co., Ltd.","18F, No. 196 Tangtou Street, Shiyan Town, Baoan District, Shenzhen Shenzhen  CN 518000 "
 MA-L,48FCB6,LAVA INTERNATIONAL(H.K) LIMITED,"UNIT L 1/F MAU LAM COMM BLDG 16-18 MAU LAM ST, JORDAN KL, HK Hong kong  CN 999077 "
@@ -27477,6 +27491,7 @@ MA-L,68B8D9,"Act KDE, Inc.","196-14, Bangi-dong, Songpa-gu Seoul  KR 138-834 "
 MA-L,68B983,b-plus GmbH,Ulrichsberger Str. 17 Deggendorf Bavaria DE 94469 
 MA-L,68B9C2,Earda Technologies co Ltd,"Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District Guangzhou Guangdong CN 511455 "
 MA-L,68B9D3,"Shenzhen Trolink Technology CO, LTD","201 B building 4 shijie, Chashu industry 505 block, Baoan airport Sanwei community, Hangcheng street Baoan area. Shenzhen GuangDong CN 518000 "
+MA-L,68BAE6,TP-Link Systems Inc.,10 Mauchly  Irvine CA US 92618 
 MA-L,68BC0C,"Cisco Systems, Inc",80 West Tasman Drive San Jose CA US 94568 
 MA-L,68BDAB,"Cisco Systems, Inc",80 West Tasman Drive San Jose CA US 94568 
 MA-L,68BE49,Nebula Matrix,"24/F Ahoke Aurora Plaza, Zhongmei RD, Longhua Dist. Shenzhen Guangdong CN 518000 "
@@ -35919,6 +35934,7 @@ MA-L,888AF5,Intel Corporate,"Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 "
 MA-L,888B5D,Storage Appliance Corporation ,"29 Su Zhou Jie, Haidian Dist. Beijing   CN 100080 "
 MA-L,888C19,Brady Corp Asia Pacific Ltd,"1, Kaki Bukit Crescent   SG 416236 "
 MA-L,888C1B,EM Microelectronic,Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074 
+MA-L,888D9B,Celestica Platform and Cloud Solution Malaysia Sdn Bhd,"Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 "
 MA-L,888E68,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,888E7F,ATOP CORPORATION,"ATOP Information Harbor, Jinjialin Experimental Economic Zone, Mianyang City, Sichuan Province, China Mianyang  CN 621000 "
 MA-L,888F10,"Shenzhen Max Infinite Technology Co.,Ltd.","Room 908 Building 2, Aviation&Space Building, No.53 Gaoxin South 9th Road, Gaoxin Community, Yuehai Street,Nanshan District, Shenzhen Shenzhen Guangdong CN 518000 "
@@ -36332,6 +36348,7 @@ MA-S,8C1F64056,DONG GUAN YUNG FU ELECTRONICS LTD.,"No.3 LIAN SHENG INDUSTRIAL AR
 MA-S,8C1F64057,"Shenzhen Broadradio RFID Technology Co., Ltd","B222, 2nd Floor, Building B, Fuhai Technology Industrial Park shenzhen guangdong CN 5178000 "
 MA-S,8C1F64058,MECT SRL,VIA E. FERMI 57/59 ALPIGNANO  IT 10091 
 MA-S,8C1F64059,MB connect line GmbH Fernwartungssysteme,Winnettener Straße 6 Dinkelsbuehl Bavaria DE 91550 
+MA-S,8C1F6405A,"YUYAMA MFG Co.,Ltd","1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 "
 MA-S,8C1F6405C,tickIoT Inc.,651 N Broad St 206 Middletown Middletown DE US 19709 
 MA-S,8C1F6405E,Pramac GmbH,Marktstr. 185 Pfullingen  DE 72793 
 MA-S,8C1F6405F,ESCAD AUTOMATION GmbH,Escadstr. 1 Pfullendorf  DE 88630 
@@ -37016,6 +37033,7 @@ MA-S,8C1F643EB,Samwell International Inc,"No. 317-1, Sec.2, An Kang Rd., Hsintie
 MA-S,8C1F643EC,SPEKTRA Schwingungstechnik und Akustik GmbH Dresden,Heidelberger Str. 12 Dresden  DE 01189 
 MA-S,8C1F643ED,The Exploration Company,"1322 Space Park Drive, Suite C-201D Houston TX US 77058 "
 MA-S,8C1F643EE,BnB Information Technology,"#813 Kongdanlo140St Goonpo city Gyeonggido Gunpo Gunpo-si/Gyeonggi-do, KR 15847 "
+MA-S,8C1F643EF,Quick Algorithm Analytics S.r.l.,Via Arcivescovo Calabiana 6 Milano Milano IT 20139 
 MA-S,8C1F643F0,Supracontrol d.o.o.,Savica I. 123 Zagreb  HR 10000 
 MA-S,8C1F643F2,SURYA ELECTRONICS,"Plot no115 ALEAP Industrial Estate Gajularamaram village, Quthubullapur Mandal HYDERABAD Telangana IN 500055 "
 MA-S,8C1F643F3,"Cambrian Works, Inc.","985 University Ave., Suite 30 Los Gatos CA US 95032 "
@@ -37398,6 +37416,7 @@ MA-S,8C1F645EC,NV BEKAERT SA,BEKAERTSTRAAT 2 ZWEVEGEM  BE 8550
 MA-S,8C1F645ED,DEUTA Werke GmbH,ET Bergisch Gladbach NRW DE 51465 
 MA-S,8C1F645F1,"HD Link Co., Ltd.","No. 710, 648 Seobusaet-gil Geumcheon-gu Seoul  KR 08504 "
 MA-S,8C1F645F2,CMC Applied Technology institute,"CMC Tower, Duy Tan street, Cau Giay Ward, Hanoi Vietnam Hanoi  VN 151831 "
+MA-S,8C1F645F3,OPGAL Systems Ltd.,"HAROTEM 22 Bar Lev Industrial Park, Misgav Israel IL 2015600 "
 MA-S,8C1F645F4,Jiangsu Yi Rong Mstar Technology Ltd.,"Building 1-4, No. 9, Yongfu Road, Dafeng Economic Development Zone,  Yancheng City Jiangsu CN 224199 "
 MA-S,8C1F645F5,HongSeok Ltd.,"166, Osan-ro, Osan-myeon Iksan-si Jeollabuk-do KR 54670 "
 MA-S,8C1F645F6,Forward Edge.AI,10108 Carter Canyon San Antonio TX US 78255 
@@ -37882,6 +37901,7 @@ MA-S,8C1F64868,"SHENZHEN PEAKE TECHNOLOGY CO.,LTD.","6th floor, Building 2,Cultu
 MA-S,8C1F6486A,VisionTools Bildanalyse Systeme GmbH,Heinrich-Hertz-Straße 7 Waghäusel Baden-Württemberg DE 68753 
 MA-S,8C1F6486B,"NYIEN-YI TECHNOLOGY(ZHUHAI)CO.,LTD.","First Floor, Workshop Building 2,No.321,Qiaohu South Road ,Baijiao Town Doumen District Zhuhai City GuangDong CN 519125 "
 MA-S,8C1F6486C,Abbott Diagnostics Technologies AS,P. O.  Box 6863 Rodeløkka Oslo Oslo NO 0504 
+MA-S,8C1F6486D,Potter Electric Signal Company,5757 Phantom Drive Hazelwood MO US 63042 
 MA-S,8C1F6486F,NewEdge Signal Solutions LLC,323 West Main Street Ayer MA US 01432 
 MA-S,8C1F64870,"Chengdu Xiuwei TechnologyDevelopment Co., Ltd","10th Floor, Building 10, No. 8 Guangfu Road, Qingyang District Chengdu City Please Select CN 610073 "
 MA-S,8C1F64871,ENTE Sp. z o.o.,ul. Gaudiego 7 Gliwice  Śląskie PL 44-100 
@@ -37914,6 +37934,7 @@ MA-S,8C1F64898,Copper Connections Ltd,"B-221, Okhla Industrial Area Phase - 1, N
 MA-S,8C1F64899,American Edge IP,7509 NW 36th St Miami FL US 33166 
 MA-S,8C1F6489A,"National Control Devices, LLC",430 Market St  Osceola  MO US 64776 
 MA-S,8C1F6489B,"Sensia Solutions,S.L.",Calle Margarita Salas 12 Leganés  ES 28919 
+MA-S,8C1F6489D,"Suzhou Nihone Electronic Technology Co.,Ltd.","No. 185 Xiaoxiang Road, Huqiu District, Suzhou City  Suzhou City  Jiangsu CN 215000 "
 MA-S,8C1F6489E,Cinetix Srl,"Via Armentera, 8 Borgo Valsugana Trento IT 38051 "
 MA-S,8C1F6489F,Potter Electric Signal Co. LLC,1609 Park 370 Place Hazelwood MO US 63043 
 MA-S,8C1F648A0,H&abyz,"(Postal 17118) 41-16, Cheoinseong-ro, Namsa-eup, Cheoin-gu, Yongin-si, Gyeonggi-do, Republic of Korea Yongin Special City Gyeonggi KR 17118 "
@@ -39727,6 +39748,7 @@ MA-M,8CC8F4D,"Beijing Xinxunxintong Eletronics Co.,Ltd","No.9 Yingfu Road,Haidia
 MA-M,8CC8F4E,Evaporcool Solutions,5100 Wilfong Road Memphis TN US 38134 
 MA-L,8CC9E9,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,8CCB14,TBS GmbH,Finkenstr. 73 Kaiserslautern  DE 67661 
+MA-L,8CCB49,Juniper Networks,1133 Innovation Way Sunnyvale CA US 94089 
 MA-L,8CCBDF,FOXCONN INTERCONNECT TECHNOLOGY ,"66-1 Zhongshan Road, Tucheng District New Taipei City Taiwan TW 23680 "
 MA-L,8CCD55,EM Microelectronic,Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074 
 MA-L,8CCDA2,"ACTP, Inc.",2400 Sand Lake Rd Orlando FL US 32809 
@@ -39876,6 +39898,7 @@ MA-M,901564B,"Shanghai AMP&MOONS'Automation Co.,Ltd.","No.168, Mingjia Road, Min
 MA-M,901564C,LINAK A/S,Smedevænget 8 6430 Guderup Guderup Jylland DK 6430 
 MA-M,901564D,"Jiangsu Kangjie Data Co., Ltd.","Jingquan Impression Building No.18, 128 Ma'anshan Road, Dantu District Zhenjiang Jiangsu CN 212114 "
 MA-M,901564E,"Guiyag Electrlcal Control Equipment Co.,Ltd","No.126 Chuangji Street, Shawen National High-tech Industrial Park, High-tech Zone Guiyang Guizhou CN 550018 "
+MA-L,901583,InnoCAT Ltd.,25 Hameyasdim Street Kfar Yehoshua  IL 3658200 
 MA-L,9016BA,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
 MA-L,901711,Hagenuk Marinekommunikation GmbH,Hamburger Chaussee 25 Flintbek  DE 24220 
 MA-L,90173F,"HUAWEI TECHNOLOGIES CO.,LTD","No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 "
@@ -40639,6 +40662,7 @@ MA-L,948835,"CRESTRON ELECTRONICS, INC.",88 Ramland Road Orangeburg NJ US 10962
 MA-L,948854,Texas Instruments,12500 TI Boulevard Dallas TX US 75243 
 MA-L,94885E,"Surfilter Network Technology Co., Ltd. ","6/f,2 Building,Kejizhong Rd2,Software Park,High-Tech District,Nanshan,Shenzhen,China Shenzhen Guangdong CN 518000 "
 MA-L,948978,"Apple, Inc.",1 Infinite Loop Cupertino CA US 95014 
+MA-L,948A9F,Zabidou Pty Ltd,"Level 3, 173 Pacific Highway North Sydney NSW AU 2060 "
 MA-L,948AC6,"Realme Chongqing Mobile Telecommunications Corp.,Ltd.","No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing. Chongqing  China CN 401120 "
 MA-L,948B03,"EAGET Innovation and Technology Co., Ltd.","3/F, Building 4, Lianchuang Technology Park,Buji Town, Shenzhen Guangdong CN 518112 "
 MA-L,948B93,Xiaomi Communications Co Ltd,"#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road Beijing Haidian District CN 100085 "
@@ -43538,6 +43562,7 @@ MA-L,A8E824,INIM ELECTRONICS S.R.L.,VIA DEI LAVORATORI 10 - FRAZIONE CENTOBUCHI 
 MA-L,A8E978,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,A8EA71,"Fiberhome Telecommunication Technologies Co.,LTD",No.5 DongXin Road Wuhan Hubei CN 430074 
 MA-L,A8EAE4,Weiser,110 Sargent Dr. New Haven CT US 06511 
+MA-L,A8ED69,"Honor Device Co., Ltd.","Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 "
 MA-L,A8ED71,Analogue Enterprises Limited,"2-6 Foo Ming Street, 2J Po Ming Building Causeway Bay  HK 999077 "
 MA-L,A8EE67,"Samsung Electronics Co.,Ltd","129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 "
 MA-L,A8EE6D,Fine Point-High Export,13800 Coppermine Rd Herndon  VA US 20171 
@@ -44681,6 +44706,7 @@ MA-L,B41678,Juniper Networks,1133 Innovation Way Sunnyvale CA US 94089
 MA-L,B4174D,PROJECT MONITOR INC,4516 Lovers Lane STE 392 DALLAS TX US 75225 
 MA-L,B41780,DTI Group Ltd,50 Affleck Rd Perth Airport Western Australia AU 6105 
 MA-L,B417A8,"Meta Platforms, Inc.",1 Hacker Way Menlo Park CA US 94025 
+MA-L,B41868,"Murata Manufacturing Co., Ltd.","1-10-1, Higashikotari Nagaokakyo-shi Kyoto JP 617-8555 "
 MA-L,B418D1,"Apple, Inc.",1 Infinite Loop Cupertino CA US 95014 
 MA-L,B41974,"Apple, Inc.",1 Infinite Loop Cupertino CA US 95014 
 MA-L,B41A1D,"Samsung Electronics Co.,Ltd","#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 "
@@ -46367,6 +46393,7 @@ MA-L,C07415,IntelPro Inc.,"19F.-1, No. 168, Sec. 2, Fuxing 3rd Rd., Zhubei City,
 MA-L,C0742B,"SHENZHEN XUNLONG SOFTWARE CO.,LIMITED","Room 532, Block A, Huameiju Business Center, Xinhu Road, Baoan 82 Area Shenzhen Guangdong CN 518133 "
 MA-L,C074AD,"Grandstream Networks, Inc.",1297 Beacon Street Brookline MA US 02446 
 MA-L,C07640,Trivedi Advanced Technologies LLC,107 Otis st Northborough MA US 01532 
+MA-L,C076B3,TP-Link Systems Inc.,10 Mauchly  Irvine CA US 92618 
 MA-L,C07831,"Huawei Device Co., Ltd.","No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 "
 MA-L,C07878,"FLEXTRONICS MANUFACTURING(ZHUHAI)CO.,LTD.","Xin Qing Science & Technology Industrial Park,Jin An Town,Doumen ,Zhuhai,Guangdong,PRC Zhuhai Guangdong CN 519180 "
 MA-L,C07982,"TCL King Electrical Appliances(Huizhou)Co.,Ltd","B Area, 10th floor, TCL multimedia Building, TCL International E City, #1001 Zhonshanyuan road,Shenzhen guangdong China CN 518058 "
@@ -53197,6 +53224,7 @@ MA-L,F42896,SPECTO PAINEIS ELETRONICOS LTDA,"RUA WALTER JOSE CORREA, AREA 12 SAO
 MA-L,F4289D,CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.,"B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 "
 MA-L,F42981,"vivo Mobile Communication Co., Ltd.","#283,BBK Road Wusha,Chang'An DongGuan City,Guangdong, CN 523860 "
 MA-L,F42A7D,"TP-LINK TECHNOLOGIES CO.,LTD.","Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan Shenzhen Guangdong CN 518057 "
+MA-L,F42ADC,TP-Link Systems Inc.,10 Mauchly  Irvine CA US 92618 
 MA-L,F42B48,Ubiqam,15 Gonen  Petah Tiqva  IL 4925915 
 MA-L,F42B7D,"Chipsguide technology CO.,LTD.","No.758 in DongHua Design House, Nan Guang Road, Nan Shan Tone, ShenZhen, Guangdong, China Shenzhen Guangdong CN 518002 "
 MA-L,F42B8C,"Samsung Electronics Co.,Ltd","#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 "
@@ -54400,6 +54428,7 @@ MA-L,FC58FA,"Shen Zhen Shi Xin Zhong Xin Technology Co.,Ltd.","Block 3, Dong Hua
 MA-L,FC597A,Zebra Technologies Inc.,ONE ZEBRA PLAZA HOLTSVILLE NY US 11742 
 MA-L,FC599F,"Ruijie Networks Co.,LTD","Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 "
 MA-L,FC59C0,Arista Networks,5453 Great America Parkway Santa Clara CA US 95054 
+MA-L,FC5A15,WNC Corporation,"No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308 "
 MA-L,FC5A1D,Hitron Technologies. Inc,"No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C Hsin-chu Taiwan TW 300 "
 MA-L,FC5ADC,Keenetic Limited,"1202, 12/F., AT TOWER, 180 ELECTRIC ROAD, NORTH POINT HONG KONG  HK 852 "
 MA-L,FC5B24,Weibel Scientific A/S,Solvang 30 Alleroed  DK 3450 
