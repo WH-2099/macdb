@@ -19,17 +19,22 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          curl -fsSL https://install.duckdb.org | sh
+          for attempt in 1 2 3 4 5; do
+            if curl -fsSL --connect-timeout 15 --max-time 120 --retry 3 --retry-all-errors https://install.duckdb.org | sh; then
+              break
+            fi
+            if [ "$attempt" -eq 5 ]; then
+              echo "Failed to install DuckDB after 5 attempts" >&2
+              exit 1
+            fi
+            sleep $((attempt * 10))
+          done
           echo "$HOME/.duckdb/cli/latest" >> "$GITHUB_PATH"
           "$HOME/.duckdb/cli/latest/duckdb" --version
 
       - name: Build database
-        uses: nick-fields/retry@v4
-        with:
-          timeout_minutes: 3
-          max_attempts: 9
-          retry_wait_seconds: 60
-          command: duckdb < build.sql
+        timeout-minutes: 3
+        run: duckdb < build.sql
 
       - name: Upload database artifact
         uses: actions/upload-artifact@v7
@@ -53,10 +58,11 @@ jobs:
           path: .
 
       - name: Commit and push if changed
-        uses: EndBug/add-and-commit@v10
+        uses: EndBug/add-and-commit@v11
         with:
           add: "mac.csv"
           message: "build(data): update mac.csv"
+          fetch: false
           default_author: user_info
           committer_name: github-actions[bot]
           committer_email: 41898282+github-actions[bot]@users.noreply.github.com
